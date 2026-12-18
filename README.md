@@ -15,7 +15,7 @@ The site is one self-contained file, `index.html`, with inline CSS and plain Jav
 | 5 | Biomaterials for Engineering | BE05004071 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Genomics and Proteomics | BE06004031 | In Progress (Chapters 1 to 3 of 5) | Draft on Drive |
 | 6 | Bioethics, IPR and Biosafety | BE06004041 | In Progress (5 chapters written, appendices pending) | Draft on Drive (Chapters 1, 2, 3, 5) |
-| 6 | Next Generation Sequencing and Data Analysis | BE06004051 | In Progress (Chapters 2, 4, 5, Appendices A to D) | Not yet uploaded |
+| 6 | Next Generation Sequencing and Data Analysis | BE06004051 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Pharmaceutical Biotechnology | BE06004071 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | NanoBiotechnology | BE06004081 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 
