@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTU BE Biotechnology Textbooks</title>
+<meta name="description" content="Free textbook catalog for GTU BE Biotechnology (2024-25 scheme, Branch 04) by Shreyas K. Dhuliya, V.V.P. Engineering College, Rajkot.">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --ink: #1d2433;
+    --muted: #5b6475;
+    --line: #e3e6ee;
+    --brand: #1f4e8c;
+    --brand-2: #2f6fbf;
+    --ok-bg: #e3f5ea;
+    --ok: #1d7a43;
+    --wip-bg: #fff3dc;
+    --wip: #9a6200;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+  header { background: linear-gradient(135deg, #1f4e8c, #2f6fbf); color: #fff; padding: 36px 20px 30px; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.3rem); letter-spacing: -0.01em; }
+  .sub { margin: 0; opacity: 0.92; font-size: 1.02rem; }
+  .author { margin: 10px 0 0; font-size: 0.98rem; opacity: 0.95; }
+  main { padding: 22px 20px 40px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: -44px auto 22px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; box-shadow: 0 4px 14px rgba(20,30,60,0.06); text-align: center; }
+  .stat b { display: block; font-size: 1.7rem; color: var(--brand); }
+  .stat span { color: var(--muted); font-size: 0.92rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filters button { border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 8px 14px; border-radius: 999px; cursor: pointer; font-size: 0.95rem; }
+  .filters button[aria-pressed="true"] { background: var(--brand); color: #fff; border-color: var(--brand); }
+  #search { flex: 1 1 240px; max-width: 360px; padding: 9px 13px; border: 1px solid var(--line); border-radius: 10px; font-size: 1rem; background: #fff; }
+  h2.sem { font-size: 1.25rem; margin: 26px 0 12px; color: var(--brand); border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 2px 8px rgba(20,30,60,0.04); }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+  .card h3 { margin: 0; font-size: 1.12rem; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  .badge { white-space: nowrap; font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); }
+  .badge.wip { background: var(--wip-bg); color: var(--wip); }
+  .desc { margin: 0; font-size: 0.96rem; }
+  .note { margin: 0; font-size: 0.88rem; color: var(--muted); }
+  .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; }
+  .btn { display: inline-block; text-decoration: none; padding: 8px 13px; border-radius: 9px; font-size: 0.92rem; font-weight: 600; border: 1px solid var(--brand); }
+  .btn.primary { background: var(--brand); color: #fff; }
+  .btn.primary:hover { background: var(--brand-2); }
+  .btn.secondary { background: #fff; color: var(--brand); }
+  .btn.disabled { border-color: var(--line); color: var(--muted); background: #f1f2f6; font-weight: 500; cursor: default; }
+  .empty { display: none; text-align: center; color: var(--muted); padding: 30px; }
+  .access { background: #eef4fc; border: 1px solid #d3e1f4; border-radius: 12px; padding: 12px 16px; font-size: 0.93rem; color: #243b5a; margin-bottom: 18px; }
+  footer { border-top: 1px solid var(--line); padding: 20px; text-align: center; color: var(--muted); font-size: 0.9rem; background: #fff; }
+  @media (max-width: 560px) {
+    .stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .stat { padding: 10px 6px; }
+    .stat b { font-size: 1.4rem; }
+    #search { max-width: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>GTU BE Biotechnology Textbooks</h1>
+    <p class="sub">GTU 2024-25 scheme, Branch 04 (Biotechnology)</p>
+    <p class="author">Shreyas K. Dhuliya, Assistant Professor of Biotechnology, V.V.P. Engineering College, Rajkot</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Book summary">
+    <div class="stat"><b id="nTotal">0</b><span>Total books</span></div>
+    <div class="stat"><b id="nDone">0</b><span>Complete</span></div>
+    <div class="stat"><b id="nWip">0</b><span>In progress</span></div>
+  </section>
+
+  <p class="access">Note for students: these books are stored on Google Drive. If a link asks you to request access, please tell your teacher.</p>
+
+  <div class="controls">
+    <div class="filters" role="group" aria-label="Filter by semester">
+      <button type="button" data-sem="all" aria-pressed="true">All</button>
+      <button type="button" data-sem="4" aria-pressed="false">Semester 4</button>
+      <button type="button" data-sem="5" aria-pressed="false">Semester 5</button>
+      <button type="button" data-sem="6" aria-pressed="false">Semester 6</button>
+    </div>
+    <input id="search" type="search" placeholder="Search by title or subject code" aria-label="Search by title or GTU subject code">
+  </div>
+
+  <div id="catalog"></div>
+  <p class="empty" id="empty">No book matches your search. Try another title or subject code.</p>
+</main>
+
+<footer>
+  <p>Free study resources for GTU BE Biotechnology students. Last updated December 2026.</p>
+</footer>
+
+<script>
+  var FILE = "https://drive.google.com/file/d/";
+  var FOLDER = "https://drive.google.com/drive/folders/";
+
+  var books = [
+    { title: "Biochemistry", code: "BE04004011", sem: 4, status: "wip",
+      desc: "Chapter 1 of 4 written (Water, pH and Energy). Chapters 2 to 4 and appendices are still to come.",
+      note: "The Drive file holds Chapter 1 only.",
+      file: "19MbX7P9iB4s_arnzb6edSJgKx6Z3PhIX", fileLabel: "Open Draft (Chapter 1)",
+      folder: "1VvzUMplUVBAhUYzTJNoR9ldYfXUbqGpt" },
+    { title: "Bioinformatics", code: "BE04004031", sem: 4, status: "ok",
+      desc: "Chapters 1 to 4 plus Appendices A to D (lab manual, PBL guide, glossary and tools, question bank).",
+      file: "1LYZNOEE2Z5Khpd4k4cIc3qIhl59GjD-9", fileLabel: "Open Latest Book",
+      folder: "1iSgwuZ8Mge2ceOf82pYMcukUkEC8LrkV" },
+    { title: "Cell Biology", code: "BE04004041", sem: 4, status: "ok",
+      desc: "Chapters 1 to 3 plus Appendices A to D. Stem cells and cancer are covered in Section 3.13.",
+      file: "1A7KfxV-_aiy4ee-YkYnG1gA6_F3rWYlr", fileLabel: "Open Latest Book",
+      folder: "11a7eWhib9zOyjbsG4Ss_xDFCtWqIdHQ-" },
+    { title: "Molecular Biology and Genetics", code: "BE05004011", sem: 5, status: "ok",
+      desc: "Chapters 1 to 5 plus Appendices A to D (lab manual for 7 practicals, PBL guide, glossary and tools, question bank).",
+      file: "1mLVjIukZitcHNVN3WBxPx5wi6VLYgsaT", fileLabel: "Open Latest Book",
+      folder: "1bbnmYfE4MFEFItv2LxFWVbpE_CkM2cqw" },
+    { title: "Biomaterials for Engineering", code: "BE05004071", sem: 5, status: "ok",
+      desc: "Chapters 1 to 5 plus Appendices A to D (lab manual, PBL guide, glossary and formula sheets, question bank).",
+      file: "154mTBjRoNH7vDAs9R9afHwolQA-Kh37Q", fileLabel: "Open Latest Book",
+      folder: "16gkYXGgagrO17Sy1B8ZCEF1AztzibIRz" },
+    { title: "Genomics and Proteomics", code: "BE06004031", sem: 6, status: "wip",
+      desc: "Chapters 1 to 3 of 5 written. Chapters 4, 5 and appendices are still to come.",
+      note: "The Drive file holds Chapters 1 to 3 only.",
+      file: "1N2Z83276QNs3r8FCrznVtxrG9_RzR93z", fileLabel: "Open Draft (Chapters 1 to 3)",
+      folder: "12g-Pewy99dNjhqsFHjgelzmAFe9hxVch" },
+    { title: "Bioethics, IPR and Biosafety", code: "BE06004041", sem: 6, status: "wip",
+      desc: "All 5 chapters are written. Appendices are still to come.",
+      note: "The Drive file holds Chapters 1, 2, 3 and 5. Chapter 4 is written but not yet added to the Drive file.",
+      file: "1Xt4qcBM_b2e99B-s0KHj0Crx3SgIDBKt", fileLabel: "Open Draft (Chapters 1, 2, 3, 5)",
+      folder: "1pBqocqn3qcxEC61bRE4zUk7wSrf2IFcj" },
+    { title: "Next Generation Sequencing and Data Analysis", code: "BE06004051", sem: 6, status: "wip",
+      desc: "Chapters 2, 4 and 5 and Appendices A to D are written. Chapters 1 and 3 are still to come.",
+      note: "In progress, not yet uploaded to Drive.",
+      file: null, folder: null },
+    { title: "Pharmaceutical Biotechnology", code: "BE06004071", sem: 6, status: "ok",
+      desc: "Chapters 1 to 5 plus Appendices A to D (lab manual for 10 practicals, PBL guide, free tools and glossary, question bank pointer).",
+      file: "1-eFpOMFE_FTqIrOTX-2ZlQNGv0DJPWNy", fileLabel: "Open Latest Book",
+      folder: "1woyKpdvvcA7dhOOAzkCsdMfelDW9SwMY" },
+    { title: "NanoBiotechnology", code: "BE06004081", sem: 6, status: "ok",
+      desc: "Chapters 1 to 5 plus Appendices A to D, with 30 figures.",
+      file: "1v1NRzBJPXueL1YFD28AWvHAILCJU-XD1", fileLabel: "Open Latest Book",
+      folder: "1X1sLuSqfzzF-oCLlzbB44Hj8PqzmeZFM" }
+  ];
+
+  var currentSem = "all";
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+
+  function card(b) {
+    var ok = b.status === "ok";
+    var h = '<article class="card">';
+    h += '<div class="top"><h3>' + esc(b.title) + '</h3><span class="badge ' + (ok ? "ok" : "wip") + '">' + (ok ? "Complete" : "In Progress") + '</span></div>';
+    h += '<p class="meta">GTU ' + esc(b.code) + ' | Semester ' + b.sem + '</p>';
+    h += '<p class="desc">' + esc(b.desc) + '</p>';
+    if (b.note) h += '<p class="note">' + esc(b.note) + '</p>';
+    h += '<div class="actions">';
+    if (b.file) h += '<a class="btn primary" href="' + FILE + b.file + '/view" target="_blank" rel="noopener">' + esc(b.fileLabel) + '</a>';
+    if (b.folder) h += '<a class="btn secondary" href="' + FOLDER + b.folder + '" target="_blank" rel="noopener">Open Drive Folder</a>';
+    if (!b.file && !b.folder) h += '<span class="btn disabled">In progress (not yet uploaded)</span>';
+    h += '</div></article>';
+    return h;
+  }
+
+  function render() {
+    var q = document.getElementById("search").value.trim().toLowerCase();
+    var cat = document.getElementById("catalog");
+    var html = "";
+    var shown = 0;
+    [4, 5, 6].forEach(function (sem) {
+      if (currentSem !== "all" && currentSem !== String(sem)) return;
+      var list = books.filter(function (b) {
+        return b.sem === sem && (!q || b.title.toLowerCase().indexOf(q) !== -1 || b.code.toLowerCase().indexOf(q) !== -1);
+      });
+      if (!list.length) return;
+      shown += list.length;
+      html += '<section><h2 class="sem">Semester ' + sem + '</h2><div class="grid">' + list.map(card).join("") + '</div></section>';
+    });
+    cat.innerHTML = html;
+    document.getElementById("empty").style.display = shown ? "none" : "block";
+  }
+
+  document.getElementById("nTotal").textContent = books.length;
+  document.getElementById("nDone").textContent = books.filter(function (b) { return b.status === "ok"; }).length;
+  document.getElementById("nWip").textContent = books.filter(function (b) { return b.status === "wip"; }).length;
+
+  Array.prototype.forEach.call(document.querySelectorAll(".filters button"), function (btn) {
+    btn.addEventListener("click", function () {
+      currentSem = btn.getAttribute("data-sem");
+      Array.prototype.forEach.call(document.querySelectorAll(".filters button"), function (x) { x.setAttribute("aria-pressed", x === btn ? "true" : "false"); });
+      render();
+    });
+  });
+  document.getElementById("search").addEventListener("input", render);
+  render();
+</script>
+</body>
+</html>
