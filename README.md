@@ -17,6 +17,7 @@ The site is one self-contained file, `index.html`, with inline CSS and plain Jav
 | 6 | Genomics and Proteomics | BE06004031 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Bioethics, IPR and Biosafety | BE06004041 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Next Generation Sequencing and Data Analysis | BE06004051 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
+| 6 | Biosimilars Technology | BE06004061 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Pharmaceutical Biotechnology | BE06004071 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | NanoBiotechnology | BE06004081 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 
