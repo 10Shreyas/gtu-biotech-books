@@ -12,6 +12,7 @@ The site is one self-contained file, `index.html`, with inline CSS and plain Jav
 | 4 | Bioinformatics | BE04004031 | Complete (Chapters 1 to 4, Appendices A to D) | Yes |
 | 4 | Cell Biology | BE04004041 | Complete (Chapters 1 to 3, Appendices A to D) | Yes |
 | 5 | Molecular Biology and Genetics | BE05004011 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
+| 5 | Genetic Engineering | BE05004031 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 5 | Biomaterials for Engineering | BE05004071 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Genomics and Proteomics | BE06004031 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
 | 6 | Bioethics, IPR and Biosafety | BE06004041 | Complete (Chapters 1 to 5, Appendices A to D) | Yes |
